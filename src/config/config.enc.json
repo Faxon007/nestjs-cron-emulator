@@ -1,0 +1,11 @@
+{
+  "port": "4000",
+  "database": {
+    "host": "pentcloud-oracle-dev-instance.czxks7rzlafy.us-east-1.rds.amazonaws.com",
+    "port": "1521",
+    "username": "AaJcAq9DhVNbZ2VdDmEK0w==",
+    "password": "OxggEApJ4Oe6TzVDuhajCQ==",
+    "schema": "CLARO-OYM-RPA",
+    "sid":"ORCL"
+  }
+}
